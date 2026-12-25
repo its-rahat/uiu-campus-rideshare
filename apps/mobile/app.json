@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "UIU Campus RideShare",
+    "slug": "uiu-campus-rideshare",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic"
+  }
+}
