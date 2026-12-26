@@ -5,10 +5,16 @@
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "start": "tsx src/index.ts",
+    "db:migrate": "knex --knexfile knexfile.cjs migrate:latest",
+    "db:rollback": "knex --knexfile knexfile.cjs migrate:rollback",
+    "db:seed": "knex --knexfile knexfile.cjs seed:run",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "express": "^5.1.0"
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "knex": "^3.1.0",
+    "pg": "^8.16.3"
   },
   "devDependencies": {
     "@types/express": "^5.0.3",

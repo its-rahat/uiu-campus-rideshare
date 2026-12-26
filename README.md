@@ -46,7 +46,7 @@ Vite prints the local URL in the terminal.
 npm run dev --workspace @uiu/api
 ```
 
-The API listens on port `3000` by default. `.env.example` documents the `PORT` setting; the starter server reads `PORT` from the process environment. Check `http://localhost:3000/health` for the health response.
+The API listens on port `3000` by default. It loads `apps/api/.env` and checks its Knex database connection at `http://localhost:3000/health`. See [docs/database.md](docs/database.md) for starting PostGIS, applying migrations, and loading local seed data.
 
 ### Type checks
 
